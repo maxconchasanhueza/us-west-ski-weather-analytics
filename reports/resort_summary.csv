@@ -1,0 +1,5 @@
+resort_name,n_days,snowfall_sum_mean,snowfall_sum_q25,snowfall_sum_median,snowfall_sum_q75,snowfall_sum_iqr,snowfall_sum_p90,snowfall_sum_p95,wind_speed_10m_max_mean,wind_speed_10m_max_q25,wind_speed_10m_max_median,wind_speed_10m_max_q75,wind_speed_10m_max_iqr,wind_speed_10m_max_p90,wind_speed_10m_max_p95,temperature_2m_mean_mean,temperature_2m_mean_q25,temperature_2m_mean_median,temperature_2m_mean_q75,temperature_2m_mean_iqr,temperature_2m_mean_p90,temperature_2m_mean_p95,powder_day_pct,melt_day_pct
+Jackson Hole,606,1.57,0.0,0.28,2.43,2.43,5.11,6.62,9.83,7.3,9.2,11.7,4.4,14.45,16.55,-5.47,-8.2,-4.9,-2.52,5.67,-0.3,0.98,0.33,8.09
+Palisades Tahoe,606,2.38,0.0,0.0,0.96,0.96,7.28,14.94,15.18,9.3,13.85,19.68,10.38,24.8,29.15,-1.12,-3.2,-0.9,1.0,4.2,2.9,3.6,5.12,36.96
+Park City,606,1.56,0.0,0.14,2.03,2.03,4.94,7.68,12.0,9.2,11.2,14.2,5.0,17.7,20.2,-4.82,-7.4,-4.6,-1.8,5.6,-0.0,1.38,0.99,9.57
+Vail,606,1.43,0.0,0.21,2.17,2.17,4.52,6.35,11.71,8.8,10.7,13.7,4.9,17.8,19.98,-5.58,-8.17,-5.4,-2.9,5.27,-0.65,0.98,0.0,7.1
